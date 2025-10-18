@@ -1,0 +1,80 @@
+/* ==== Reset ==== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ==== Skip link ==== */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: 10px;
+}
+
+/* ==== Navigation ==== */
+.nav {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  background-color: #4CAF50;
+  padding: 0;
+  margin: 0;
+}
+.nav li a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+.nav li a:hover {
+  background-color: #45a049;
+  transition: 0.3s;
+}
+.nav .active {
+  background-color: #2e7d32;
+}
+
+/* ==== Gallery ==== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 10px;
+  padding: 20px;
+}
+.gallery img {
+  width: 100%;
+  border: 3px solid #ddd;
+  padding: 5px;
+  border-radius: 10px;
+}
+.gallery img:nth-child(even) {
+  border-radius: 30px;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+  transition: 0.4s;
+}
+
+/* ==== Flex Layout ==== */
+.about-flex {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ==== Footer ==== */
+footer {
+  text-align: center;
+  background-color: #333;
+  color: white;
+  padding: 10px 0;
+}
